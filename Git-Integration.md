@@ -1,5 +1,5 @@
-Gitとの連携
-==========
+Configuration for GitIntegration
+=================================
 
 .gitconfig
 
