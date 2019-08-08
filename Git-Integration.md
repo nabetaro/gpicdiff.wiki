@@ -1,4 +1,4 @@
-Configuration for GitIntegration
+Configuration for Git Integration
 =================================
 
 .gitconfig
