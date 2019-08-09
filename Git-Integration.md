@@ -14,6 +14,11 @@ Configuration for Git Integration
     *.jpg diff=imagediff
     *.png diff=imagediff
 
+then:
+
+    $ git diff --ext-diff
+    or
+    $ git log -p --ext-diff
 
 git-gpicdiff.sh
 
