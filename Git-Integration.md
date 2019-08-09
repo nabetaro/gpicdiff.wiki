@@ -14,12 +14,6 @@ Configuration for Git Integration
     *.jpg diff=imagediff
     *.png diff=imagediff
 
-then:
-
-    $ git diff --ext-diff
-    or
-    $ git log -p --ext-diff
-
 git-gpicdiff.sh
 
     #!/bin/sh
@@ -28,3 +22,9 @@ git-gpicdiff.sh
     hash2=`echo ${6} | cut -c 1-7`
     
     gpicdiff --label-path1=${1}:${hash1} --label-path2=${1}:${hash2} $2 $5
+
+then:
+
+    $ git diff --ext-diff
+    or
+    $ git log -p --ext-diff
